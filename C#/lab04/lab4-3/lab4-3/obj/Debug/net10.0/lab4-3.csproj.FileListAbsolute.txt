@@ -1,0 +1,17 @@
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\bin\Debug\net10.0\lab4-3.exe
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\bin\Debug\net10.0\lab4-3.deps.json
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\bin\Debug\net10.0\lab4-3.runtimeconfig.json
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\bin\Debug\net10.0\lab4-3.runtimeconfig.dev.json
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\bin\Debug\net10.0\lab4-3.dll
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\bin\Debug\net10.0\lab4-3.pdb
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\obj\Debug\net10.0\lab4-3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\obj\Debug\net10.0\lab4-3.AssemblyInfoInputs.cache
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\obj\Debug\net10.0\lab4-3.AssemblyInfo.cs
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\obj\Debug\net10.0\lab4-3.csproj.CoreCompileInputs.cache
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\obj\Debug\net10.0\lab4-3.sourcelink.json
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\obj\Debug\net10.0\lab4-3.dll
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\obj\Debug\net10.0\refint\lab4-3.dll
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\obj\Debug\net10.0\lab4-3.pdb
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\obj\Debug\net10.0\lab4-3.genruntimeconfig.cache
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\obj\Debug\net10.0\ref\lab4-3.dll
+C:\Workpaces\Github\.net-developer\C#\lab04\lab4-3\lab4-3\obj\Debug\net10.0\lab4-3.csproj.Up2Date

@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Workpaces\\Github\\.net-developer\\C#\\lab04\\lab4-2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76070A63-E543-4DA1-B008-FD0DF5D0D52D}|lab4-2\\lab4-2.csproj|c:\\workpaces\\github\\.net-developer\\c#\\lab04\\lab4-2\\lab4-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76070A63-E543-4DA1-B008-FD0DF5D0D52D}|lab4-2\\lab4-2.csproj|solutionrelative:lab4-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76070A63-E543-4DA1-B008-FD0DF5D0D52D}|lab4-2\\lab4-2.csproj|c:\\workpaces\\github\\.net-developer\\c#\\lab04\\lab4-2\\lab4-2\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76070A63-E543-4DA1-B008-FD0DF5D0D52D}|lab4-2\\lab4-2.csproj|solutionrelative:lab4-2\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76070A63-E543-4DA1-B008-FD0DF5D0D52D}|lab4-2\\lab4-2.csproj|c:\\workpaces\\github\\.net-developer\\c#\\lab04\\lab4-2\\lab4-2\\studentcollege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76070A63-E543-4DA1-B008-FD0DF5D0D52D}|lab4-2\\lab4-2.csproj|solutionrelative:lab4-2\\studentcollege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76070A63-E543-4DA1-B008-FD0DF5D0D52D}|lab4-2\\lab4-2.csproj|c:\\workpaces\\github\\.net-developer\\c#\\lab04\\lab4-2\\lab4-2\\studentuniversity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76070A63-E543-4DA1-B008-FD0DF5D0D52D}|lab4-2\\lab4-2.csproj|solutionrelative:lab4-2\\studentuniversity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentUniversity.cs",
+              "DocumentMoniker": "C:\\Workpaces\\Github\\.net-developer\\C#\\lab04\\lab4-2\\lab4-2\\StudentUniversity.cs",
+              "RelativeDocumentMoniker": "lab4-2\\StudentUniversity.cs",
+              "ToolTip": "C:\\Workpaces\\Github\\.net-developer\\C#\\lab04\\lab4-2\\lab4-2\\StudentUniversity.cs",
+              "RelativeToolTip": "lab4-2\\StudentUniversity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T17:03:54.066Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentCollege.cs",
+              "DocumentMoniker": "C:\\Workpaces\\Github\\.net-developer\\C#\\lab04\\lab4-2\\lab4-2\\StudentCollege.cs",
+              "RelativeDocumentMoniker": "lab4-2\\StudentCollege.cs",
+              "ToolTip": "C:\\Workpaces\\Github\\.net-developer\\C#\\lab04\\lab4-2\\lab4-2\\StudentCollege.cs",
+              "RelativeToolTip": "lab4-2\\StudentCollege.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:58:23.386Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Workpaces\\Github\\.net-developer\\C#\\lab04\\lab4-2\\lab4-2\\Student.cs",
+              "RelativeDocumentMoniker": "lab4-2\\Student.cs",
+              "ToolTip": "C:\\Workpaces\\Github\\.net-developer\\C#\\lab04\\lab4-2\\lab4-2\\Student.cs",
+              "RelativeToolTip": "lab4-2\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:54:30.494Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Workpaces\\Github\\.net-developer\\C#\\lab04\\lab4-2\\lab4-2\\Program.cs",
+              "RelativeDocumentMoniker": "lab4-2\\Program.cs",
+              "ToolTip": "C:\\Workpaces\\Github\\.net-developer\\C#\\lab04\\lab4-2\\lab4-2\\Program.cs",
+              "RelativeToolTip": "lab4-2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:52:11.085Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
