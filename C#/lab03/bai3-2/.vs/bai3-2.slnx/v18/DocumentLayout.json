@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workpaces\\Github\\.net-developer\\C#\\lab03\\bai3-2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE88EAE-DBDC-40DE-959A-CC74CCE2110C}|bai3-2\\bai3-2.csproj|d:\\workpaces\\github\\.net-developer\\c#\\lab03\\bai3-2\\bai3-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EE88EAE-DBDC-40DE-959A-CC74CCE2110C}|bai3-2\\bai3-2.csproj|solutionrelative:bai3-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE88EAE-DBDC-40DE-959A-CC74CCE2110C}|bai3-2\\bai3-2.csproj|d:\\workpaces\\github\\.net-developer\\c#\\lab03\\bai3-2\\bai3-2\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EE88EAE-DBDC-40DE-959A-CC74CCE2110C}|bai3-2\\bai3-2.csproj|solutionrelative:bai3-2\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\lab03\\bai3-2\\bai3-2\\Book.cs",
+              "RelativeDocumentMoniker": "bai3-2\\Book.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\lab03\\bai3-2\\bai3-2\\Book.cs",
+              "RelativeToolTip": "bai3-2\\Book.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAwwEoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T10:09:36.071Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\lab03\\bai3-2\\bai3-2\\Program.cs",
+              "RelativeDocumentMoniker": "bai3-2\\Program.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\lab03\\bai3-2\\bai3-2\\Program.cs",
+              "RelativeToolTip": "bai3-2\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T10:08:58.063Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
