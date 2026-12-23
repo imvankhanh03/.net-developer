@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6CD1D71-5231-49B7-87AE-487847E15913}|bai4\\bai4.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai4\\bai4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6CD1D71-5231-49B7-87AE-487847E15913}|bai4\\bai4.csproj|solutionrelative:bai4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai4\\bai4\\Program.cs",
+              "RelativeDocumentMoniker": "bai4\\Program.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai4\\bai4\\Program.cs",
+              "RelativeToolTip": "bai4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T02:56:59.219Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
