@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2779183-0E0D-4A19-9B10-D1C7B5854945}|bai23\\bai23.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai23\\bai23\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2779183-0E0D-4A19-9B10-D1C7B5854945}|bai23\\bai23.csproj|solutionrelative:bai23\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2779183-0E0D-4A19-9B10-D1C7B5854945}|bai23\\bai23.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai23\\bai23\\cuahang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2779183-0E0D-4A19-9B10-D1C7B5854945}|bai23\\bai23.csproj|solutionrelative:bai23\\cuahang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2779183-0E0D-4A19-9B10-D1C7B5854945}|bai23\\bai23.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai23\\bai23\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2779183-0E0D-4A19-9B10-D1C7B5854945}|bai23\\bai23.csproj|solutionrelative:bai23\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2779183-0E0D-4A19-9B10-D1C7B5854945}|bai23\\bai23.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai23\\bai23\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2779183-0E0D-4A19-9B10-D1C7B5854945}|bai23\\bai23.csproj|solutionrelative:bai23\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2779183-0E0D-4A19-9B10-D1C7B5854945}|bai23\\bai23.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai23\\bai23\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2779183-0E0D-4A19-9B10-D1C7B5854945}|bai23\\bai23.csproj|solutionrelative:bai23\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2779183-0E0D-4A19-9B10-D1C7B5854945}|bai23\\bai23.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai23\\bai23\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2779183-0E0D-4A19-9B10-D1C7B5854945}|bai23\\bai23.csproj|solutionrelative:bai23\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CuaHang.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\bai23\\CuaHang.cs",
+              "RelativeDocumentMoniker": "bai23\\CuaHang.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\bai23\\CuaHang.cs",
+              "RelativeToolTip": "bai23\\CuaHang.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAiwFgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T15:04:38.921Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DonHang.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\bai23\\DonHang.cs",
+              "RelativeDocumentMoniker": "bai23\\DonHang.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\bai23\\DonHang.cs",
+              "RelativeToolTip": "bai23\\DonHang.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwD8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T15:04:16.041Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChiTietDonHang.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\bai23\\ChiTietDonHang.cs",
+              "RelativeDocumentMoniker": "bai23\\ChiTietDonHang.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\bai23\\ChiTietDonHang.cs",
+              "RelativeToolTip": "bai23\\ChiTietDonHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T15:02:51.066Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\bai23\\KhachHang.cs",
+              "RelativeDocumentMoniker": "bai23\\KhachHang.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\bai23\\KhachHang.cs",
+              "RelativeToolTip": "bai23\\KhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T15:02:10.682Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\bai23\\SanPham.cs",
+              "RelativeDocumentMoniker": "bai23\\SanPham.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\bai23\\SanPham.cs",
+              "RelativeToolTip": "bai23\\SanPham.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwCAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T15:00:52.74Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\bai23\\Program.cs",
+              "RelativeDocumentMoniker": "bai23\\Program.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai23\\bai23\\Program.cs",
+              "RelativeToolTip": "bai23\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T14:59:45.846Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
