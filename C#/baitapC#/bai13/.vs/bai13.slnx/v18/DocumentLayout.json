@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5DF242-B817-4F58-816D-6A820C5C02A0}|bai13\\bai13.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai13\\bai13\\fulltimeemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5DF242-B817-4F58-816D-6A820C5C02A0}|bai13\\bai13.csproj|solutionrelative:bai13\\fulltimeemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5DF242-B817-4F58-816D-6A820C5C02A0}|bai13\\bai13.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai13\\bai13\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5DF242-B817-4F58-816D-6A820C5C02A0}|bai13\\bai13.csproj|solutionrelative:bai13\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5DF242-B817-4F58-816D-6A820C5C02A0}|bai13\\bai13.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai13\\bai13\\studentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5DF242-B817-4F58-816D-6A820C5C02A0}|bai13\\bai13.csproj|solutionrelative:bai13\\studentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5DF242-B817-4F58-816D-6A820C5C02A0}|bai13\\bai13.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai13\\bai13\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5DF242-B817-4F58-816D-6A820C5C02A0}|bai13\\bai13.csproj|solutionrelative:bai13\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5DF242-B817-4F58-816D-6A820C5C02A0}|bai13\\bai13.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai13\\bai13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B5DF242-B817-4F58-816D-6A820C5C02A0}|bai13\\bai13.csproj|solutionrelative:bai13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FullTimeEmployee.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai13\\bai13\\FullTimeEmployee.cs",
+              "RelativeDocumentMoniker": "bai13\\FullTimeEmployee.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai13\\bai13\\FullTimeEmployee.cs",
+              "RelativeToolTip": "bai13\\FullTimeEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:56:01.678Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai13\\bai13\\Employee.cs",
+              "RelativeDocumentMoniker": "bai13\\Employee.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai13\\bai13\\Employee.cs",
+              "RelativeToolTip": "bai13\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:55:28.378Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentManager.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai13\\bai13\\StudentManager.cs",
+              "RelativeDocumentMoniker": "bai13\\StudentManager.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai13\\bai13\\StudentManager.cs",
+              "RelativeToolTip": "bai13\\StudentManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:54:49.478Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai13\\bai13\\Student.cs",
+              "RelativeDocumentMoniker": "bai13\\Student.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai13\\bai13\\Student.cs",
+              "RelativeToolTip": "bai13\\Student.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAywCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:52:50.82Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai13\\bai13\\Program.cs",
+              "RelativeDocumentMoniker": "bai13\\Program.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai13\\bai13\\Program.cs",
+              "RelativeToolTip": "bai13\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:52:36.99Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

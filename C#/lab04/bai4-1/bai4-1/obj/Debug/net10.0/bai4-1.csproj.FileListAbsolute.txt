@@ -1,0 +1,17 @@
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\bin\Debug\net10.0\bai4-1.exe
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\bin\Debug\net10.0\bai4-1.deps.json
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\bin\Debug\net10.0\bai4-1.runtimeconfig.json
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\bin\Debug\net10.0\bai4-1.runtimeconfig.dev.json
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\bin\Debug\net10.0\bai4-1.dll
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\bin\Debug\net10.0\bai4-1.pdb
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\obj\Debug\net10.0\bai4-1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\obj\Debug\net10.0\bai4-1.AssemblyInfoInputs.cache
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\obj\Debug\net10.0\bai4-1.AssemblyInfo.cs
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\obj\Debug\net10.0\bai4-1.csproj.CoreCompileInputs.cache
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\obj\Debug\net10.0\bai4-1.sourcelink.json
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\obj\Debug\net10.0\bai4-1.dll
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\obj\Debug\net10.0\refint\bai4-1.dll
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\obj\Debug\net10.0\bai4-1.pdb
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\obj\Debug\net10.0\bai4-1.genruntimeconfig.cache
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\obj\Debug\net10.0\ref\bai4-1.dll
+D:\Workpaces\Github\.net-developer\C#\lab04\bai4-1\bai4-1\obj\Debug\net10.0\bai4-1.csproj.Up2Date

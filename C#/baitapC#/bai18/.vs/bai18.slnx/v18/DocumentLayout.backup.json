@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai18\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA44821E-29CC-4C8A-9680-8FC785BA8F1E}|bai18\\bai18.csproj|d:\\workpaces\\github\\.net-developer\\c#\\baitapc#\\bai18\\bai18\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA44821E-29CC-4C8A-9680-8FC785BA8F1E}|bai18\\bai18.csproj|solutionrelative:bai18\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai18\\bai18\\Program.cs",
+              "RelativeDocumentMoniker": "bai18\\Program.cs",
+              "ToolTip": "D:\\Workpaces\\Github\\.net-developer\\C#\\baitapC#\\bai18\\bai18\\Program.cs",
+              "RelativeToolTip": "bai18\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T01:30:16.021Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
